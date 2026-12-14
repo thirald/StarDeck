@@ -1,8 +1,8 @@
-# 🚀 StarDeck — votre Stream Deck virtuel pour Star Citizen
+# 🚀 StarDeck — Votre Deck virtuel pour Star Citizen
 
-![Présentation StarDeck](presentation.webp)
+![Présentation StarDeck — Votre Deck virtuel](StarDeck-presentation-Votre-Deck-virtuel-apercu.webp)
 
-StarDeck transforme votre tablette (iPad ou Android) en Stream Deck tactile : une grille 8×8 de boutons personnalisables qui envoient vos raccourcis clavier à Star Citizen, sans acheter de matériel supplémentaire. L'application tourne sur votre PC Windows, la tablette affiche la grille, et chaque bouton touché envoie l'action au jeu. PC et tablette doivent être sur le même Wi-Fi.
+StarDeck transforme votre tablette (iPad ou Android) en Votre Deck virtuel tactile : une grille 8×8 de boutons personnalisables qui envoient vos raccourcis clavier à Star Citizen, sans acheter de boîtier compatible supplémentaire. L'application tourne sur votre PC Windows, la tablette affiche la grille, et chaque bouton touché envoie l'action au jeu. PC et tablette doivent être sur le même Wi-Fi.
 
 ## 📥 Téléchargement
 
